@@ -1,0 +1,10 @@
+artifact_location: file:c:/Users/Sharath/Downloads/quant_project/quant_project/notebooks/../mlruns/811631365981993036/models/m-686c29730d0247d1b45e37037a2f8a2b/artifacts
+creation_timestamp: 1778439439901
+experiment_id: '811631365981993036'
+last_updated_timestamp: 1778439448049
+model_id: m-686c29730d0247d1b45e37037a2f8a2b
+model_type: null
+name: lgbm_final_model
+source_run_id: 39546738a52e458f86ffe716594b5280
+status: 2
+status_message: null

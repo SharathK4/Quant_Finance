@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Sharath/Downloads/quant_project/quant_project/notebooks/../mlruns/811631365981993036/39546738a52e458f86ffe716594b5280/artifacts
+end_time: 1778439448068
+entry_point_name: ''
+experiment_id: '811631365981993036'
+lifecycle_stage: active
+run_id: 39546738a52e458f86ffe716594b5280
+run_name: final_model_full_IS
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778439439664
+status: 3
+tags: []
+user_id: Sharath

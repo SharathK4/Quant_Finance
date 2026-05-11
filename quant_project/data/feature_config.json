@@ -1,0 +1,16 @@
+{
+  "features": [
+    "ret_1d",
+    "ret_5d",
+    "ret_overnight",
+    "hl_range",
+    "close_vs_ma20",
+    "close_vs_ma50",
+    "rvol_5d",
+    "vol_ratio_5_20",
+    "rsi_14",
+    "bb_position",
+    "vix_vs_ma20",
+    "bn_ret_1d"
+  ]
+}

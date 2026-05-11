@@ -1,0 +1,8 @@
+artifact_location: file:c:/Users/Sharath/Downloads/quant_project/quant_project/notebooks/../mlruns/811631365981993036
+creation_time: 1778439421622
+experiment_id: '811631365981993036'
+last_update_time: 1778439421622
+lifecycle_stage: active
+name: nifty50_direction_prediction
+trace_location: null
+workspace: default

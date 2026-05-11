@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Sharath/Downloads/quant_project/quant_project/notebooks/../mlruns/811631365981993036/e58813ac4c6a4ad18226be656020f83c/artifacts
+end_time: 1778439439640
+entry_point_name: ''
+experiment_id: '811631365981993036'
+lifecycle_stage: active
+run_id: e58813ac4c6a4ad18226be656020f83c
+run_name: walk_forward_lgbm
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778439439130
+status: 3
+tags: []
+user_id: Sharath

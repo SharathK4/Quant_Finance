@@ -1,0 +1,14 @@
+{
+  "scheme": "expanding",
+  "min_train_size": 252,
+  "step_size": 63,
+  "test_size": 63,
+  "n_folds": 8,
+  "oos_start": "2025-07-01",
+  "oos_end": "2025-12-31",
+  "baselines": {
+    "majority_balanced_acc": 0.5,
+    "best_nontrivial_auc": 0.5151966989629485,
+    "majority_accuracy": 0.5375153751537516
+  }
+}
